@@ -20,7 +20,7 @@ export default function Hero() {
       <div className="relative mx-auto w-full max-w-7xl px-5 sm:px-8">
         <div className="max-w-3xl">
           <p
-            className="animate-fade-up mb-6 flex items-center gap-3 text-xs font-medium uppercase tracking-[0.3em] text-brass"
+            className="animate-fade-up mb-6 flex items-center gap-3 text-[11px] font-medium uppercase tracking-[0.2em] sm:text-xs sm:tracking-[0.3em] text-brass"
             style={{ "--delay": "150ms" } as React.CSSProperties}
           >
             <span className="h-px w-10 bg-brass" />

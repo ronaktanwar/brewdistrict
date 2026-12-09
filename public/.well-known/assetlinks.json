@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.brewdistrict.app",
+      "sha256_cert_fingerprints": [
+        "B4:92:A8:62:B1:17:18:BC:95:C0:D5:A0:05:D0:34:7C:C5:9F:58:17:88:89:3E:A5:EE:CE:6B:6E:CF:9B:B3:CF"
+      ]
+    }
+  }
+]
