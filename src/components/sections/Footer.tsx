@@ -98,7 +98,7 @@ export default function Footer() {
       <div className="overflow-hidden border-t border-white/[0.06]">
         <p
           aria-hidden
-          className="select-none whitespace-nowrap text-center font-display text-[19vw] font-light italic leading-[0.85] text-transparent [-webkit-text-stroke:1px_rgba(201,162,122,0.25)]"
+          className="select-none whitespace-nowrap text-center font-display text-[15vw] font-light italic leading-[0.85] text-transparent [-webkit-text-stroke:1px_rgba(201,162,122,0.25)]"
         >
           Brew District
         </p>
